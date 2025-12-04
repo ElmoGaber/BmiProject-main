@@ -1,6 +1,6 @@
-import 'package:bmiproject/feature/Bmi/Data/model/BmiModel.dart';
-import 'package:bmiproject/feature/Bmi/Domain/Entity/bmiEntity.dart';
-import 'package:bmiproject/feature/Bmi/Domain/repository/Base_Bmi_Repo.dart';
+import 'package:bmiproject/feature/Bmi/Data/model/bmi_model.dart';
+import 'package:bmiproject/feature/Bmi/Domain/Entity/bmi_entity.dart';
+import 'package:bmiproject/feature/Bmi/Domain/repository/base_bmi_repo.dart';
 import 'package:dio/dio.dart';
 
 class BmiRepoImplementation extends BaseBmiRepo {
@@ -19,7 +19,7 @@ class BmiRepoImplementation extends BaseBmiRepo {
         },
       ),
     );
-    print(res.data);
+
     var data = Bmimodel.fromJson(res.data['data']);
     return data;
   }

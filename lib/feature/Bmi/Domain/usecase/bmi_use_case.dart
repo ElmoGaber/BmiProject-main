@@ -1,8 +1,8 @@
-import 'package:bmiproject/feature/Bmi/Domain/Entity/bmiEntity.dart';
-import 'package:bmiproject/feature/Bmi/Domain/repository/Base_Bmi_Repo.dart';
+import 'package:bmiproject/feature/Bmi/Domain/Entity/bmi_entity.dart';
+import 'package:bmiproject/feature/Bmi/Domain/repository/base_bmi_repo.dart';
 
 class BmiUseCase {
-  BaseBmiRepo _baseBmiRepo;
+  final BaseBmiRepo _baseBmiRepo;
   BmiUseCase(this._baseBmiRepo);
 
   Future<Bmientity> call({

@@ -1,4 +1,4 @@
-import 'package:bmiproject/feature/Bmi/Domain/Entity/bmiEntity.dart';
+import 'package:bmiproject/feature/Bmi/Domain/Entity/bmi_entity.dart';
 
 class Bmimodel extends Bmientity {
   Bmimodel({
