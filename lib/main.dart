@@ -1,4 +1,4 @@
-import 'package:bmiproject/feature/Bmi/Presentation/Screens/OnBoardingScreen.dart';
+import 'package:bmiproject/feature/Bmi/Presentation/Screens/on_boarding_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
