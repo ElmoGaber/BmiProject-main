@@ -1,0 +1,35 @@
+Analyzing BmiProject-main...                                    
+
+   info - The file name 'AppColors.dart' isn't a lower_case_with_underscores identifier - lib\core\colors\AppColors.dart:1:1 - file_names
+   info - The variable name 'Primary_Color' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:4:16 - non_constant_identifier_names
+   info - The variable name 'bright_Green' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:5:16 - non_constant_identifier_names
+   info - The variable name 'off_wite' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:6:16 - non_constant_identifier_names
+   info - The variable name 'off_witeFont' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:7:16 - non_constant_identifier_names
+   info - The variable name 'Dark_Green' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:8:16 - non_constant_identifier_names
+   info - The variable name 'scaffold_Color' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:9:16 - non_constant_identifier_names
+   info - The variable name 'Button_Color' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:10:16 - non_constant_identifier_names
+   info - The variable name 'Divider' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:11:16 - non_constant_identifier_names
+   info - The variable name 'Container_Color' isn't a lowerCamelCase identifier - lib\core\colors\AppColors.dart:12:16 - non_constant_identifier_names
+   info - The file name 'BmiModel.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Data\model\BmiModel.dart:1:1 - file_names
+   info - The file name 'Bmi_Repo_IMplementation.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Data\repo_implementation\Bmi_Repo_IMplementation.dart:1:1 - file_names
+   info - Don't invoke 'print' in production code - lib\feature\Bmi\Data\repo_implementation\Bmi_Repo_IMplementation.dart:22:5 - avoid_print
+   info - The file name 'bmiEntity.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Domain\Entity\bmiEntity.dart:1:1 - file_names
+   info - The file name 'Base_Bmi_Repo.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Domain\repository\Base_Bmi_Repo.dart:1:1 - file_names
+   info - The file name 'BmiUseCase.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Domain\usecase\BmiUseCase.dart:1:1 - file_names
+   info - The private field _baseBmiRepo could be 'final' - lib\feature\Bmi\Domain\usecase\BmiUseCase.dart:5:15 - prefer_final_fields
+   info - The file name 'OnBoardingScreen.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Presentation\Screens\OnBoardingScreen.dart:1:1 - file_names
+   info - The file name 'dataScreen.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Presentation\Screens\dataScreen.dart:1:1 - file_names
+   info - The file name 'resultScreen.dart' isn't a lower_case_with_underscores identifier - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:1:1 - file_names
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:98:39 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:121:43 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:150:43 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:195:29 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:204:29 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\resultScreen.dart:213:29 - unnecessary_string_interpolations
+   info - Constructors in '@immutable' classes should be declared as 'const' - lib\feature\Bmi\Presentation\Widgets\gender_widget.dart:5:3 - prefer_const_constructors_in_immutables
+   info - The type name 'textformfield' isn't an UpperCamelCase identifier - lib\feature\Bmi\Presentation\Widgets\textformfield.dart:4:7 - camel_case_types
+   info - The variable name 'Controller' isn't a lowerCamelCase identifier - lib\feature\Bmi\Presentation\Widgets\textformfield.dart:10:19 - non_constant_identifier_names
+   info - The variable name 'Keyboard' isn't a lowerCamelCase identifier - lib\feature\Bmi\Presentation\Widgets\textformfield.dart:11:19 - non_constant_identifier_names
+   info - The variable name 'Controller' isn't a lowerCamelCase identifier - lib\feature\Bmi\Presentation\Widgets\textformfield.dart:17:31 - non_constant_identifier_names
+   info - The variable name 'Keyboard' isn't a lowerCamelCase identifier - lib\feature\Bmi\Presentation\Widgets\textformfield.dart:18:23 - non_constant_identifier_names
+
