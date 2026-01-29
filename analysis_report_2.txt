@@ -1,0 +1,5 @@
+Analyzing BmiProject-main...                                    
+
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\result_screen.dart:121:43 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\feature\Bmi\Presentation\Screens\result_screen.dart:150:43 - unnecessary_string_interpolations
+

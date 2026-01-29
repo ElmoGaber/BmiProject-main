@@ -118,7 +118,7 @@ class _ResultscreenState extends State<Resultscreen> {
                                     Column(
                                       children: [
                                         Text(
-                                          "${data.height}",
+                                          data.height,
                                           style: TextStyle(
                                             fontSize: 20,
                                             fontWeight: FontWeight.w700,
@@ -147,7 +147,7 @@ class _ResultscreenState extends State<Resultscreen> {
                                     Column(
                                       children: [
                                         Text(
-                                          "${data.weight}",
+                                          data.weight,
                                           style: TextStyle(
                                             fontSize: 20,
                                             fontWeight: FontWeight.w700,
